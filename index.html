@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Tracker Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="dashboard-card">
+            <div class="header">
+                <h1>Health Dashboard</h1>
+                <p>Welcome back, Alex</p>
+            </div>
+            
+            <div class="health-stats">
+                <div class="stat-card">
+                    <div class="stat-icon heart-rate">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 21.35L10.55 20.03C5.4 15.36 2 12.28 2 8.5C2 5.42 4.42 3 7.5 3C9.24 3 10.91 3.81 12 5.09C13.09 3.81 14.76 3 16.5 3C19.58 3 22 5.42 22 8.5C22 12.28 18.6 15.36 13.45 20.04L12 21.35Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Heart Rate</h3>
+                        <p class="stat-value">72 <span>bpm</span></p>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon steps">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M13.5 5.5C14.5 5.5 15.25 6.25 15.25 7.25C15.25 8.25 14.5 9 13.5 9C12.5 9 11.75 8.25 11.75 7.25C11.75 6.25 12.5 5.5 13.5 5.5Z" fill="currentColor"/>
+                            <path d="M9.75 11C10.75 11 11.5 11.75 11.5 12.75C11.5 13.75 10.75 14.5 9.75 14.5C8.75 14.5 8 13.75 8 12.75C8 11.75 8.75 11 9.75 11Z" fill="currentColor"/>
+                            <path d="M16.5 11C17.5 11 18.25 11.75 18.25 12.75C18.25 13.75 17.5 14.5 16.5 14.5C15.5 14.5 14.75 13.75 14.75 12.75C14.75 11.75 15.5 11 16.5 11Z" fill="currentColor"/>
+                            <path d="M9.75 5.5C10.75 5.5 11.5 6.25 11.5 7.25C11.5 8.25 10.75 9 9.75 9C8.75 9 8 8.25 8 7.25C8 6.25 8.75 5.5 9.75 5.5Z" fill="currentColor"/>
+                            <path d="M13.5 16.5C14.5 16.5 15.25 17.25 15.25 18.25C15.25 19.25 14.5 20 13.5 20C12.5 20 11.75 19.25 11.75 18.25C11.75 17.25 12.5 16.5 13.5 16.5Z" fill="currentColor"/>
+                            <path d="M9.75 16.5C10.75 16.5 11.5 17.25 11.5 18.25C11.5 19.25 10.75 20 9.75 20C8.75 20 8 19.25 8 18.25C8 17.25 8.75 16.5 9.75 16.5Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Steps</h3>
+                        <p class="stat-value">8,432</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon water">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 20C16.4183 20 20 16.4183 20 12C20 7.58172 16.4183 4 12 4C7.58172 4 4 7.58172 4 12C4 16.4183 7.58172 20 12 20Z" fill="currentColor"/>
+                            <path d="M11 8H13V12H11V8Z" fill="white"/>
+                            <path d="M11 14H13V16H11V14Z" fill="white"/>
+                        </svg>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Water</h3>
+                        <p class="stat-value">6 <span>glasses</span></p>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon sleep">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M17.75 6.5H21C21.4142 6.5 21.75 6.83579 21.75 7.25C21.75 7.66421 21.4142 8 21 8H19.5V17.75C19.5 19.5449 18.0449 21 16.25 21H7.75C5.95507 21 4.5 19.5449 4.5 17.75V8H3C2.58579 8 2.25 7.66421 2.25 7.25C2.25 6.83579 2.58579 6.5 3 6.5H6.25V4.25C6.25 2.45507 7.70507 1 9.5 1H14.5C16.2949 1 17.75 2.45507 17.75 4.25V6.5ZM17.75 8V10.25H6.25V8H17.75ZM6.25 12.5H17.75V17.75C17.75 18.3023 17.3023 18.75 16.75 18.75H7.25C6.69772 18.75 6.25 18.3023 6.25 17.75V12.5ZM16.25 4.25C16.25 3.2835 15.4665 2.5 14.5 2.5H9.5C8.5335 2.5 7.75 3.2835 7.75 4.25V6.5H16.25V4.25Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Sleep</h3>
+                        <p class="stat-value">7.2 <span>hours</span></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="progress-section">
+                <div class="progress-header">
+                    <h2>Daily Goals</h2>
+                    <span>75% completed</span>
+                </div>
+                
+                <div class="goal-progress">
+                    <div class="goal-item">
+                        <div class="goal-info">
+                            <span>Steps</span>
+                            <span>8,000/10,000</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="goal-item">
+                        <div class="goal-info">
+                            <span>Water</span>
+                            <span>6/8 glasses</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="goal-item">
+                        <div class="goal-info">
+                            <span>Sleep</span>
+                            <span>7.2/8 hours</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="activity-section">
+                <h2>Recent Activity</h2>
+                <div class="activity-list">
+                    <div class="activity-item">
+                        <div class="activity-icon walk">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M13.5 5.5C14.5 5.5 15.25 6.25 15.25 7.25C15.25 8.25 14.5 9 13.5 9C12.5 9 11.75 8.25 11.75 7.25C11.75 6.25 12.5 5.5 13.5 5.5Z" fill="currentColor"/>
+                                <path d="M9.75 11C10.75 11 11.5 11.75 11.5 12.75C11.5 13.75 10.75 14.5 9.75 14.5C8.75 14.5 8 13.75 8 12.75C8 11.75 8.75 11 9.75 11Z" fill="currentColor"/>
+                                <path d="M16.5 11C17.5 11 18.25 11.75 18.25 12.75C18.25 13.75 17.5 14.5 16.5 14.5C15.5 14.5 14.75 13.75 14.75 12.75C14.75 11.75 15.5 11 16.5 11Z" fill="currentColor"/>
+                                <path d="M9.75 5.5C10.75 5.5 11.5 6.25 11.5 7.25C11.5 8.25 10.75 9 9.75 9C8.75 9 8 8.25 8 7.25C8 6.25 8.75 5.5 9.75 5.5Z" fill="currentColor"/>
+                                <path d="M12 16.5L10 18.5L11.5 20L12 19.5L15.5 23L17 21.5L12 16.5Z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <div class="activity-details">
+                            <h3>Morning Walk</h3>
+                            <p>30 minutes • 2.5 km</p>
+                        </div>
+                        <span class="activity-time">8:30 AM</span>
+                    </div>
+                    
+                    <div class="activity-item">
+                        <div class="activity-icon water-activity">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 20C16.4183 20 20 16.4183 20 12C20 7.58172 16.4183 4 12 4C7.58172 4 4 7.58172 4 12C4 16.4183 7.58172 20 12 20Z" fill="currentColor"/>
+                                <path d="M11 8H13V12H11V8Z" fill="white"/>
+                                <path d="M11 14H13V16H11V14Z" fill="white"/>
+                            </svg>
+                        </div>
+                        <div class="activity-details">
+                            <h3>Water Intake</h3>
+                            <p>Glass of water</p>
+                        </div>
+                        <span class="activity-time">10:15 AM</span>
+                    </div>
+                    
+                    <div class="activity-item">
+                        <div class="activity-icon meditation">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C13.1 2 14 2.9 14 4C14 5.1 13.1 6 12 6C10.9 6 10 5.1 10 4C10 2.9 10.9 2 12 2Z" fill="currentColor"/>
+                                <path d="M21 9V7L20 4C19.7 3 19.1 2.2 18.3 1.7L16.9 0.7C16.4 0.3 15.7 0 15 0C14.3 0 13.6 0.3 13.1 0.7L11.7 1.7C10.9 2.2 10.3 3 10 4L9 7V9C9 10.1 8.1 11 7 11H5C3.9 11 3 11.9 3 13V14C3 15.1 3.9 16 5 16H6V21C6 22.1 6.9 23 8 23H16C17.1 23 18 22.1 18 21V16H19C20.1 16 21 15.1 21 14V13C21 11.9 20.1 11 19 11H17C15.9 11 15 10.1 15 9V7L14 4C13.7 3 13.1 2.2 12.3 1.7L10.9 0.7C10.4 0.3 9.7 0 9 0C8.3 0 7.6 0.3 7.1 0.7L5.7 1.7C4.9 2.2 4.3 3 4 4L3 7V9C3 10.1 3.9 11 5 11H7C8.1 11 9 10.1 9 9V7L10 4C10.3 3 10.9 2.2 11.7 1.7L13.1 0.7C13.6 0.3 14.3 0 15 0C15.7 0 16.4 0.3 16.9 0.7L18.3 1.7C19.1 2.2 19.7 3 20 4L21 7V9Z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <div class="activity-details">
+                            <h3>Meditation</h3>
+                            <p>15 minutes mindfulness</p>
+                        </div>
+                        <span class="activity-time">12:45 PM</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="sidebar">
+            <div class="quick-actions">
+                <h2>Quick Actions</h2>
+                <div class="action-buttons">
+                    <button class="action-btn water-btn">
+                        <div class="btn-icon water-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 20C16.4183 20 20 16.4183 20 12C20 7.58172 16.4183 4 12 4C7.58172 4 4 7.58172 4 12C4 16.4183 7.58172 20 12 20Z" fill="currentColor"/>
+                                <path d="M11 8H13V12H11V8Z" fill="white"/>
+                                <path d="M11 14H13V16H11V14Z" fill="white"/>
+                            </svg>
+                        </div>
+                        <span>Log Water</span>
+                    </button>
+                    <button class="action-btn steps-btn">
+                        <div class="btn-icon steps-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M13.5 5.5C14.5 5.5 15.25 6.25 15.25 7.25C15.25 8.25 14.5 9 13.5 9C12.5 9 11.75 8.25 11.75 7.25C11.75 6.25 12.5 5.5 13.5 5.5Z" fill="currentColor"/>
+                                <path d="M9.75 11C10.75 11 11.5 11.75 11.5 12.75C11.5 13.75 10.75 14.5 9.75 14.5C8.75 14.5 8 13.75 8 12.75C8 11.75 8.75 11 9.75 11Z" fill="currentColor"/>
+                                <path d="M16.5 11C17.5 11 18.25 11.75 18.25 12.75C18.25 13.75 17.5 14.5 16.5 14.5C15.5 14.5 14.75 13.75 14.75 12.75C14.75 11.75 15.5 11 16.5 11Z" fill="currentColor"/>
+                                <path d="M9.75 5.5C10.75 5.5 11.5 6.25 11.5 7.25C11.5 8.25 10.75 9 9.75 9C8.75 9 8 8.25 8 7.25C8 6.25 8.75 5.5 9.75 5.5Z" fill="currentColor"/>
+                                <path d="M13.5 16.5C14.5 16.5 15.25 17.25 15.25 18.25C15.25 19.25 14.5 20 13.5 20C12.5 20 11.75 19.25 11.75 18.25C11.75 17.25 12.5 16.5 13.5 16.5Z" fill="currentColor"/>
+                                <path d="M9.75 16.5C10.75 16.5 11.5 17.25 11.5 18.25C11.5 19.25 10.75 20 9.75 20C8.75 20 8 19.25 8 18.25C8 17.25 8.75 16.5 9.75 16.5Z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <span>Add Steps</span>
+                    </button>
+                    <button class="action-btn meditation-btn">
+                        <div class="btn-icon meditation-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C13.1 2 14 2.9 14 4C14 5.1 13.1 6 12 6C10.9 6 10 5.1 10 4C10 2.9 10.9 2 12 2Z" fill="currentColor"/>
+                                <path d="M21 9V7L20 4C19.7 3 19.1 2.2 18.3 1.7L16.9 0.7C16.4 0.3 15.7 0 15 0C14.3 0 13.6 0.3 13.1 0.7L11.7 1.7C10.9 2.2 10.3 3 10 4L9 7V9C9 10.1 8.1 11 7 11H5C3.9 11 3 11.9 3 13V14C3 15.1 3.9 16 5 16H6V21C6 22.1 6.9 23 8 23H16C17.1 23 18 22.1 18 21V16H19C20.1 16 21 15.1 21 14V13C21 11.9 20.1 11 19 11H17C15.9 11 15 10.1 15 9V7L14 4C13.7 3 13.1 2.2 12.3 1.7L10.9 0.7C10.4 0.3 9.7 0 9 0C8.3 0 7.6 0.3 7.1 0.7L5.7 1.7C4.9 2.2 4.3 3 4 4L3 7V9C3 10.1 3.9 11 5 11H7C8.1 11 9 10.1 9 9V7L10 4C10.3 3 10.9 2.2 11.7 1.7L13.1 0.7C13.6 0.3 14.3 0.3 14.9 0.7L16.3 1.7C17.1 2.2 17.7 3 18 4L19 7V9Z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <span>Meditate</span>
+                    </button>
+                    <button class="action-btn workout-btn">
+                        <div class="btn-icon workout-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20.57 14.86L22 13.43C22.78 12.65 22.78 11.39 22 10.61L20.57 9.18C19.79 8.4 19.79 7.14 20.57 6.36L19.14 4.93C18.36 4.15 17.1 4.15 16.32 4.93L14.89 6.36C14.11 7.14 12.85 7.14 12.07 6.36L10.64 4.93C9.86 4.15 8.6 4.15 7.82 4.93L6.39 6.36C5.61 7.14 5.61 8.4 6.39 9.18L7.82 10.61C8.6 11.39 8.6 12.65 7.82 13.43L6.39 14.86C5.61 15.64 5.61 16.9 6.39 17.68L7.82 19.11C8.6 19.89 9.86 19.89 10.64 19.11L12.07 17.68C12.85 16.9 14.11 16.9 14.89 17.68L16.32 19.11C17.1 19.89 18.36 19.89 19.14 19.11L20.57 17.68C21.35 16.9 21.35 15.64 20.57 14.86ZM12 15.5C10.07 15.5 8.5 13.93 8.5 12C8.5 10.07 10.07 8.5 12 8.5C13.93 8.5 15.5 10.07 15.5 12C15.5 13.93 13.93 15.5 12 15.5Z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <span>Workout</span>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="weekly-summary">
+                <h2>Weekly Summary</h2>
+                <div class="chart-container">
+                    <div class="chart-bars">
+                        <div class="chart-bar" style="height: 70%">
+                            <span>Mon</span>
+                        </div>
+                        <div class="chart-bar" style="height: 85%">
+                            <span>Tue</span>
+                        </div>
+                        <div class="chart-bar" style="height: 60%">
+                            <span>Wed</span>
+                        </div>
+                        <div class="chart-bar" style="height: 90%">
+                            <span>Thu</span>
+                        </div>
+                        <div class="chart-bar" style="height: 75%">
+                            <span>Fri</span>
+                        </div>
+                        <div class="chart-bar" style="height: 40%">
+                            <span>Sat</span>
+                        </div>
+                        <div class="chart-bar" style="height: 65%">
+                            <span>Sun</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="summary-stats">
+                    <div class="summary-item">
+                        <p>Total Steps</p>
+                        <p class="summary-value">52,840</p>
+                    </div>
+                    <div class="summary-item">
+                        <p>Avg. Sleep</p>
+                        <p class="summary-value">7.1 hrs</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
